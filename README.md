@@ -13,3 +13,12 @@ Question 1: Encapsulation
 
 
 Question 2: Inheritance
+Simple class hierarchy diagram
+                 Vehicle
+                /   |    \ 
+          Trotro  Taxi  IntercityBus
+                              |
+                            VipBus
+                            
+Error: Cannot override the final method from Vehicle
+In the class Vehicle(base class) the method getRegistrationNumber() has be declared final which cannot be overridden by any subclasses(including Taxi).
