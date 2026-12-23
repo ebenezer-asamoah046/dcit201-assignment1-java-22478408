@@ -21,4 +21,4 @@ Simple class hierarchy diagram
                             VipBus
                             
 Error: Cannot override the final method from Vehicle
-In the class Vehicle(base class) the method getRegistrationNumber() has be declared final which cannot be overridden by any subclasses(including Taxi).
+In the class Vehicle(base class) the method getRegistrationNumber() has be declared final which cannot be overridden by any subclasses(including Taxi). Therefore, Taxi cannot provide its own implementation of this method.
