@@ -3,7 +3,7 @@ Full Name: Ebenezer Asamoah Adjei
 
 Student ID: 22478408
 
-Public Repository Link: https://github.com/ebenezer-asamoah046/dcit201-assignment1-java-22478408.git
+Public Repository Link: 
 
 # How to Run Each Question
 Question 1:
@@ -23,7 +23,7 @@ javac *.java
 java NotificationTest
 
 # Output of Each Question
-Question 1 (Encapuslation):
+Question 1 (Encapsulation):
 Output:
 Invalid phone number: Invalid details
 true
@@ -74,8 +74,10 @@ Invalid Recipient
 Email | Recipient: ebenezer123@gmail.com | Message: Welcome to our platform. Your ... | Cost: GHS 0.00
 SMS | Recipient: 0551234567 | Message: Dear customer, your account ha... | Cost: GHS 0.10
 Total cost: GHS 0.10
+Email scheduled for ebenezer123@gmail.com at 2026-12-27 09:00
+SMS scheduled for 0551234567 at 2026-12-27 09:00
 
-
+# AI assistance was used
 AI was used to explain the concept that I did not get it and also to understand why certain works in the program.
 
 Question 1: Encapsulation
