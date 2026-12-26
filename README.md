@@ -54,6 +54,7 @@ Transport Fare: 180.00
 
 Question 3 (Polymorphism):
 Output:
+Staff ID: 2458 | Name: Ebenezer | Role: Salaried | Pay: 2000.00
 Staff ID: 1453 | Name: Deborah | Role: Hourly | Pay: 3500.00
 Staff ID: 3538 | Name: Sarah | Role: Commission | Pay: 540.00
 Staff ID: 4853 | Name: Amos | Role: Intern | Pay: 1200.00
