@@ -25,6 +25,7 @@ java NotificationTest
 # Output of Each Question
 Question 1 (Encapuslation):
 Output:
+Invalid phone number: Invalid details
 true
 false
 true
@@ -78,7 +79,7 @@ Total cost: GHS 0.10
 AI was used to explain the concept that I did not get it and also to understand why certain works in the program.
 
 Question 1: Encapsulation
-
+There is no setBalance() to prevent direct changes to the balance but should be change through deposit() and withdraw(), and no getPin() to protect the PIN. If balance and pin were public, anyone could change it without permission.
 
 
 
