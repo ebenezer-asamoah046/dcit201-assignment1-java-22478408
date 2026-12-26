@@ -9,7 +9,7 @@ public class WalletTest {
         MoMoWallet w2 = new MoMoWallet("Hannah Pascal", "0546236556", "4567");
 
         try {
-            MoMoWallet w3 = new MoMoWallet("Invalid User", "1234567890", "1234");
+            new MoMoWallet("Invalid User", "1234567890", "1234");
         } catch (IllegalArgumentException e) {
             System.out.println("Invalid phone number: " + e.getMessage());
         }
