@@ -8,17 +8,23 @@ public class WalletTest {
 
         MoMoWallet w2 = new MoMoWallet("Hannah Pascal", "0546236556", "4567");
 
+        try {
+            MoMoWallet w3 = new MoMoWallet("Invalid User", "1234567890", "1234");
+        } catch (IllegalArgumentException e) {
+            System.out.println("Invalid phone number: " + e.getMessage());
+        }
+
         System.out.println(w1.deposit(400));
         System.out.println(w1.deposit(-60));
-        
+
         System.out.println(w2.deposit(70));
         System.out.println(w2.deposit(-80));
 
-        System.out.println(w1.withdraw(45,"1543"));
+        System.out.println(w1.withdraw(45, "1543"));
         System.out.println(w2.withdraw(90, "7867"));
 
         System.out.println(w1.transfer(w2, 60, "1543"));
-        
+
         System.out.println(w1.withdraw(500, "1543"));
         System.out.println(w2.withdraw(8000, "4567"));
 
@@ -26,8 +32,5 @@ public class WalletTest {
 
         System.out.println(w1.toString());
         System.out.println(w2.toString());
-
-
-
     }
 }
