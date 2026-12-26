@@ -6,6 +6,21 @@ Student ID: 22478408
 Public Repository Link: 
 
 How to Run Each Question
+Question 1:
+javac *.java
+java WalletTest
+
+Question 2:
+javac *.java
+java VehicleTest
+
+Question 3:
+javac *.java 
+java PayrollTest
+
+Question 4:
+javac *.java 
+java NotificationTest
 
 Question 1: Encapsulation
 
