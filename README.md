@@ -28,3 +28,7 @@ Compile-time polymorphism: calculateBonus()
 Run-time polymorphism: calculatePay() and getRole()
 
 In an Inheritance a superclass reference (Employee) can refer to the objects of its subclasses (HourlyEmployee, CommissionEmployee and Intern). It allows employee objects to store in a single Employee[] array. Each object prints it role due run-time polymorphism of getRole() belong to the actual object.
+
+Question 4: Abstraction
+Error: Cannot instantiate the type Notification
+The Notification class is an abstract class, meaning it cannot be instantiated directly. It serves as a blueprint for its subclasses, such as PushNotification, EmailNotification and SmsNotification.
