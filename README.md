@@ -3,9 +3,9 @@ Full Name: Ebenezer Asamoah Adjei
 
 Student ID: 22478408
 
-Public Repository Link: 
+Public Repository Link: https://github.com/ebenezer-asamoah046/dcit201-assignment1-java-22478408.git
 
-How to Run Each Question
+# How to Run Each Question
 Question 1:
 javac *.java
 java WalletTest
@@ -21,6 +21,61 @@ java PayrollTest
 Question 4:
 javac *.java 
 java NotificationTest
+
+# Output of Each Question
+Question 1 (Encapuslation):
+Output:
+true
+false
+true
+false
+true
+false
+true
+false
+false
+true
+Ebenezer Asamoah (054****562): GHS 295.00
+Hannah Pascal (054****556): GHS 130.00
+
+Question 2 (Inheritance):
+Output:
+Reg: GR-4578-26 | Capacity: 8
+Transport Fare: 75.00
+Reg: GH-4543-26 | Capacity: 10 | Route: Accra-Kumasi
+Transport Fare: 36.00
+Reg: ER-4383-26 | Capacity: 4 | A/C: No
+Transport Fare: 60.00
+Reg: WD-4584-25 | Capacity: 20 | Company: MetroMass
+Transport Fare: 80.00
+Reg: CE-3436 | Capacity: 35 | Company: TransitBus | Has Wifi: Yes
+Transport Fare: 180.00
+
+Question 3 (Polymorphism):
+Output:
+Staff ID: 1453 | Name: Deborah | Role: Hourly | Pay: 3500.00
+Staff ID: 3538 | Name: Sarah | Role: Commission | Pay: 540.00
+Staff ID: 4853 | Name: Amos | Role: Intern | Pay: 1200.00
+Total Payroll: 7240.0
+200.0
+600.0
+Fixed amount
+Hours worked: 170.0
+Sales Total: 200.0
+Fixed amount
+Failed: Monthly salary cannot be negative.
+Failed: Hours worked cannot be negative.
+
+Question 4 (Abstraction):
+Output:
+Push | Recipient: tok_241234567 | Message: Your account has been credited... | Cost: GHS 0.00
+Invalid Recipient
+Email | Recipient: ebenezer123@gmail.com | Message: Welcome to our platform. Your ... | Cost: GHS 0.00
+SMS | Recipient: 0551234567 | Message: Dear customer, your account ha... | Cost: GHS 0.10
+Total cost: GHS 0.10
+
+
+AI was used to explain the concept that I did not get it and also to understand why certain works in the program.
 
 Question 1: Encapsulation
 
