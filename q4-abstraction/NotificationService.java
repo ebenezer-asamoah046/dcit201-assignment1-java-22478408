@@ -16,7 +16,7 @@ public class NotificationService {
         this.notifications.add(notification);
     }
 
-    public void sendAll() {
+    public double sendAll() {
         double totalCost = 0.0;
 
         for (Notification notification : notifications) {
@@ -25,23 +25,26 @@ public class NotificationService {
 
             System.out.println(result);
 
-            if (!result.equals("Invalid Recipient")) {
+            if (notification.isValidRecipient()) {
                 totalCost += notification.getCost();
             }
         }
 
         System.out.printf("Total cost: GHS %.2f%n", totalCost);
+
+        return totalCost;
     }
 
     public void scheduleAll(String time) {
 
         for (Notification notification : notifications) {
 
-            if (notification instanceof Schedulable) {
+            if (notification.isValidRecipient() &&
+                    notification instanceof Schedulable) {
 
                 Schedulable schedulable = (Schedulable) notification;
 
-                schedulable.schedule(time);
+                System.out.println(schedulable.schedule(time));
             }
         }
     }
