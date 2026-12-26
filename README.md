@@ -3,7 +3,7 @@ Full Name: Ebenezer Asamoah Adjei
 
 Student ID: 22478408
 
-Public Repository Link: 
+Public Repository Link: https://github.com/ebenezer-asamoah046/dcit201-assignment1-java-22478408.git
 
 # How to Run Each Question
 Question 1:
